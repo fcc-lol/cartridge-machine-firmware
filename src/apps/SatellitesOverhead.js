@@ -42,7 +42,7 @@ const MapWrapper = styled.div`
     background: black;
 
     .leaflet-tile {
-      filter: brightness(5) contrast(10) invert(1);
+      filter: grayscale(1) brightness(2.3) contrast(10);
     }
 
     .leaflet-interactive {
@@ -290,7 +290,7 @@ const SatellitesOverhead = ({ fccApiKey }) => {
           attributionControl={false}
         >
           <TileLayer
-            url="https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png"
+            url="https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}"
             opacity={0.1}
           />
           <RangeCircle center={defaultLocation} radius={radius} />
