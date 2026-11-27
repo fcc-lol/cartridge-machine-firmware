@@ -17,7 +17,9 @@ const manageCacheSize = () => {
 };
 
 const EarthImage = styled.img`
-  width: 80%;
+  height: 100%;
+  width: auto;
+  object-fit: contain;
   opacity: ${(props) => (props.loaded ? 1 : 0)};
   transition: opacity 0.5s ease-in-out;
 `;
